@@ -1,5 +1,7 @@
 # Smart Canteen — Zero-Queue Campus Pre-Order & Kitchen System
 
+**Live Demo:** [https://smart-canteen-peach.vercel.app/](https://smart-canteen-peach.vercel.app/)
+
 A full-stack campus dining platform built with **React 18**, **Vite**, **Recharts**, and **Spring Boot 3 / Spring Data JPA**. Designed to eliminate peak-hour cafeteria queues with scheduled pickup slots, custom kitchen notes, live order tracking, a real-time Kitchen Display System (KDS), and dynamic server-computed admin analytics.
 
 ---
